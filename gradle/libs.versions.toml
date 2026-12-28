@@ -1,17 +1,17 @@
 [versions]
-kotlin = "2.4.21"
+kotlin = "2.5.0"
 kotlinx = "1.11.0"
-ktor = "3.6.1"
-kotest = "6.2.7"
+ktor = "3.6.3"
+kotest = "6.3.0"
 kafka = "4.4.0"
 testcontainers = "2.0.5"
-micrometer = "1.18.0"
-logback = "1.6.8"
+micrometer = "1.18.1"
+logback = "1.6.10"
 logstash-logback-encoder = "9.0"
-arrow = "2.3.0.1"
+arrow = "2.4.0"
 # Overstyringer av sårbare transitive versjoner, se build.gradle.kts
-jackson = "3.3.0"
-lz4-java = "1.14.0"
+jackson = "3.3.1"
+lz4-java = "1.16.0"
 snappy-java = "1.1.10.12"
 
 [libraries]
